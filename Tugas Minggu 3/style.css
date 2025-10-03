@@ -1,0 +1,22 @@
+body {
+    background: linear-gradient(to bottom, white, #5da5fd);
+    font-family: sans-serif;
+    height: 100vh;
+}
+
+h1{
+    color: rgb(114, 163, 247);
+    text-align: center;
+    text-shadow: 2px 2px 4px;
+    animation: pulse 3s infinite;
+}
+@keyframes pulse{
+    0% {color: rgb(191, 218, 235);}
+    50%{color:rgb(154, 197, 240);}
+    100%{color: #568df4;}
+}
+p{
+    margin-bottom: 10px;
+    color: rgb(28, 119, 230);
+    text-align: justify;
+}
